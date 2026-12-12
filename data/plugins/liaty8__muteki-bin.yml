@@ -1,0 +1,6 @@
+url: https://github.com/liaty8/muteki-bin
+name: liaty8/muteki-bin
+category: ui
+description:
+  en: 'Right-sidebar console for the Muteki binary (pwn / RE) CTF preset: shows the per-challenge ledger (primitive book, offset table with source counts and stale markers, stage gates, exp runs and triage, bypass-audit counter) and writes runtime switches (attended / unattended, review policy, first-solve report) that the preset''s reviewer and ledger read on their next decision without a restart; the preset body (persona, evidence capture, read-only reviewer) and the ledger skill install separately via the repo''s scripts/install.py.'
+  zh: 'Muteki 二进制（pwn / RE）CTF 预设的右侧栏控制台：显示按题隔离的账本（原语账簿、偏移表与来源计数及过期标记、阶段门禁、exp 运行与分诊、绕路审计计数），并写入运行时开关（人主导 / 无人值守、review 策略、首解即报），预设的审查员与账本下一次决策即生效、不用重启；预设本体（persona、证据捕获、只读审查）与账本技能需另用仓库的 scripts/install.py 安装。'
